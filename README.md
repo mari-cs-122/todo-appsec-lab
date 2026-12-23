@@ -31,11 +31,25 @@ Versão segura (porta 5001), com os mesmos usuários:
 
 ## Evidências
 
-### SQL Injection: antes
-![Ataque mostrando tarefas de outro usuário](prints/antes.png)
+## Evidências
 
-### SQL Injection: depois
-![Ataque bloqueado](prints/depois.png)
+### SQL Injection (`' OR 1=1 #` — fuga de escopo nas tarefas)
+* **Antes (porta 5000):**
+  ![SQLi OR 1=1 antes](prints/sqli-or-antes.png)
+* **Depois (porta 5001):**
+  ![SQLi OR 1=1 depois](prints/sqli-or-depois.png)
+
+### SQL Injection (`UNION SELECT` — leitura de utilizadores)
+* **Antes (porta 5000):**
+  ![SQLi UNION antes](prints/sqli-union-antes.png)
+* **Depois (porta 5001):**
+  ![SQLi UNION depois](prints/sqli-union-depois.png)
+
+### IDOR (`/tarefa/3` — acesso direto a recurso de outro utilizador)
+* **Antes (porta 5000):**
+  ![IDOR antes](prints/idor-antes.png)
+* **Depois (porta 5001):**
+  ![IDOR depois](prints/idor-depois.png)
 
 ## Limitações conhecidas
 
