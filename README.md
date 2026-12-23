@@ -31,7 +31,11 @@ Versão segura (porta 5001), com os mesmos usuários:
 
 ## Evidências
 
-Os prints do antes e depois estão na pasta `prints/`.
+### SQL Injection: antes
+![Ataque mostrando tarefas de outro usuário](prints/antes.png)
+
+### SQL Injection: depois
+![Ataque bloqueado](prints/depois.png)
 
 ## Limitações conhecidas
 
